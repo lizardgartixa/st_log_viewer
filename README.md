@@ -160,5 +160,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 
 ---
-
-⭐ If you find this tool useful, please consider giving it a star!
